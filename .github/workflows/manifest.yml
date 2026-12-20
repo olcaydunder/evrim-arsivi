@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 10
     steps:
       # Büyük medya dosyalarını indirmeden: yalnızca meta.json'lar ve araçlar
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           filter: blob:none
           sparse-checkout: |
